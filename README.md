@@ -32,9 +32,10 @@ Diseño: **Aurora en tema claro** (`data-nz-theme="light"`, packs por CDN pinead
 | `omie.json` | OMIE | abierta con atribución |
 | `ree_vivo.json` | REE/ESIOS | restringida |
 
-⚠️ **No publicar sin resolver la licencia de REE** (su aviso legal prohíbe la
-reutilización; la capa `plantas` del visor ya va marcada «restringida»). Alternativa
-si se publica: rehacer el inventario de centrales con OSM (`power=plant`, ODbL).
+⚠️ **Publicado** en https://ntizar.github.io/tu-luz/ con snapshot de plantas derivado de REE.
+El visor de OpenInfraES ya sirve públicamente esos mismos datos; aun así, la licencia REE
+es «restringida». Si en algún momento se prefiere cortar ese riesgo: rehacer el inventario
+de centrales con OSM (`power=plant`, ODbL) y regenerar el snapshot.
 
 ## Actualizar
 
@@ -48,4 +49,4 @@ Si alguna fuente falla, se conserva el snapshot anterior y el script sale en roj
 ## Origen
 
 Inspirado en Headwatts (Ryan McEntush). Datos e infraestructura: OpenInfraES (David Antizar).
-Repo privado: MVP de validación, no destinado a público.
+Publicado en https://ntizar.github.io/tu-luz/ — MVP de validación.

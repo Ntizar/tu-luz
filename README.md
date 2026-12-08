@@ -6,10 +6,14 @@ hecha con los datos del visor [OpenInfraES](https://github.com/Ntizar/OpenInfraE
 
 Eliges un municipio y ves:
 
-1. las centrales de tu municipio (o de tu provincia, si no hay en el municipio),
-2. el mix de potencia instalada de tu CCAA,
-3. el precio mayorista OMIE de hoy (a cuarto de hora),
-4. la foto viva del sistema eléctrico español (ESIOS/REE).
+1. un **mapa** (Leaflet + OpenStreetMap) con tus centrales y tu municipio,
+2. las centrales de tu municipio (o de tu provincia, si no hay en el municipio),
+3. el mix de potencia instalada de tu CCAA,
+4. el precio mayorista OMIE de hoy (a cuarto de hora),
+5. la foto viva del sistema eléctrico español (ESIOS/REE).
+
+Diseño: **Aurora en tema claro** (`data-nz-theme="light"`, packs por CDN pineados a
+`v10.10.0`). Sin CSS propio más allá de la geometría del contenedor del mapa.
 
 ## Lo que NO es
 

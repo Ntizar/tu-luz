@@ -55,12 +55,15 @@ def main():
     munis = []
     for f in pm["features"]:
         p = f["properties"]
+        c = (f.get("geometry") or {}).get("coordinates") or [None, None]
         munis.append({
             "ine": p.get("cod_ine"),
             "nombre": p.get("municipio"),
             "provincia": p.get("provincia"),
             "ccaa": p.get("ccaa"),
             "poblacion": p.get("poblacion_2023"),
+            "lon": round(c[0], 4) if c[0] is not None else None,
+            "lat": round(c[1], 4) if c[1] is not None else None,
         })
     nuevos["municipios.json"] = munis
 
